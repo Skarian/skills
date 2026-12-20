@@ -66,6 +66,10 @@ Before retiring a skill, interview me.
 
 Retiring a skill should be a decision, not cleanup drift. Keep the original skill intact under `skills/retired/<skill>/` and explain what changed, why it was retired, and what replaces it if anything does.
 
+### Work on branches
+
+Start all new work on a new feature branch, never directly on `main`. If the current worktree is dirty, create a new git worktree on a new branch and work there. Merge into `main` through pull requests.
+
 ## Some general rules
 
 These are here to keep the repo pointed in the right direction:
