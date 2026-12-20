@@ -15,9 +15,3 @@ Each skill keeps its original source. Its `RETIREMENT.md` records the retirement
 | `precommit-review` | Codex `/review` and Codex code review cover commit-readiness review without a dedicated phased skill | - |
 | [relay](relay/RETIREMENT.md) | The user started [codex-router](https://github.com/Skarian/codex-router) as the replacement project. | - |
 | [scratch](scratch/RETIREMENT.md) | Better harness UIs removed the need to preview scratch files directly. | - |
-
-## Retired Documents
-
-[ROADMAP.md](ROADMAP.md) moved here on 2026-10-13. It was a temporary migration plan and no longer serves as an active roadmap.
-
-The active catalogs and individual retirement records replace its inventory notes. The archived document remains intact.
