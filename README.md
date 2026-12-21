@@ -35,6 +35,14 @@ Workflows specific to my setup.
 | --- | --- | --- |
 | [mac-screenshot](skills/personal/mac-screenshot/) | Review the latest macOS screenshot on Desktop | - |
 
+## MCPs
+
+Small MCP servers I run for my agents. Each folder's README covers setup.
+
+| MCP | Description | Source |
+| --- | --- | --- |
+| [sketch](mcps/sketch/) | Send marked-up iPad screenshots to your agents | - |
+
 See [retired skills](skills/retired/) for past workflows and [acknowledgments](ACKNOWLEDGMENTS.md) for sources and credits.
 
 ## Install
