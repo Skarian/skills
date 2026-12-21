@@ -18,6 +18,8 @@ This repo is personal-first, but I want it to be useful to someone else who find
 
 The repo has three categories. `skills/project/` is for workflows I install into coding projects. `skills/general/` is for broader workflows I use across projects or in my agent environment. `skills/personal/` is for personal workflows that may only make sense for me.
 
+`mcps/` holds small MCP servers I run for my agents, one folder per server. Each needs a README that covers what it does, its tools, setup, and running it as a service. Keep the code tiny and close to the Node standard library, and keep my private setup details (hostnames, other services on my PC) out of the folder. List each one in the root README's MCPs table.
+
 ### Keep the skill library sharp
 
 Keep this repo as a tight library of workflows I actually use.
