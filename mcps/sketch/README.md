@@ -2,7 +2,7 @@
 
 Draw on an iPad screenshot, save it, and your coding agents can see it.
 
-sketch is a small MCP server. An iPad Shortcut uploads each marked-up screenshot when you save it to Photos. Agents fetch the images with two tools:
+sketch is a small MCP server. An iPad Shortcut uploads each marked-up screenshot when you save it to Photos, while a Sketch Focus is on. Agents fetch the images with two tools:
 
 | Tool | What it does |
 | --- | --- |
